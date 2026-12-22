@@ -1,0 +1,42 @@
+{
+  "nodes": {
+    "dioptas-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796908316,
+        "narHash": "sha256-r2Z3gjVvnOlFpPwd5F6Zpv0csEkQu3W7yAF1dvn6GY8=",
+        "owner": "Dioptas",
+        "repo": "Dioptas",
+        "rev": "41db0d0ed876a80f0c4d387c0682a659c64d52f4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Dioptas",
+        "ref": "0.15.0",
+        "repo": "Dioptas",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797493581,
+        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
+    "root": {
+      "inputs": {
+        "dioptas-src": "dioptas-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
